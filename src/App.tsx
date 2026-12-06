@@ -59,7 +59,7 @@ export default function App() {
             mode === 'PORTSYNC_AI'
               ? 'Switched to PortSync Smart Priority & Dynamic Crane Dispatch.'
               : 'Switched to Legacy Manual FIFO Dispatch (baseline comparison).',
-          level: (mode === 'PORTSYNC_AI' ? 'success' : 'warn') as const,
+          level: mode === 'PORTSYNC_AI' ? ('success' as const) : ('warn' as const),
         },
         ...prev.eventLog,
       ].slice(0, 14),
